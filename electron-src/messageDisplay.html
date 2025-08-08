@@ -1,0 +1,67 @@
+<!-- messageDisplay.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Message Display</title>
+    <style>
+        body {
+            /*display: flex;*/
+            display: none;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0); /* Transparent background */
+            color:black; /* Default text color */
+            font-size: 24px; /* Default font size */
+            margin: 0;
+            
+            overflow: hidden;
+            vertical-align: middle;
+        }
+        #messageContainer {
+            word-wrap: break-word;
+            border:0px solid black;
+            padding:20px
+            
+            
+             /* Ensure padding is applied */
+        }
+        .message-container {
+            position: relative;
+            display: inline-block;
+            
+            
+            background-color: white;
+            color: black;
+            font-size: 24px;
+            max-width: 100%; /* Adjust as needed */
+            height:100%;
+            word-wrap: break-word; /* Ensure text wraps within the container */
+        }
+        .close-button {
+            position: absolute;
+            top: 0px;
+            right: 0px;
+            background: black;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 20px;
+            height: 20px;
+            font-size: 18px;
+            cursor: pointer;
+            z-index:100;
+        }
+    </style>
+</head>
+<body>
+    <div class="message-container">
+        <div id="messageContainer"></div>
+        <button class="close-button" id="closeButton">X</button>
+    </div>
+    
+    <script src="messageHandler.js"></script>
+</body>
+</html>

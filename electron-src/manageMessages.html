@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self' https://motivation.mywebsolutions.co.in:3000;">
+    
+
+    <title>Manage Messages</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Add Category</h2>
+        <div class="form-group">
+            <label for="categoryName">Category Name:</label>
+            <input type="text" id="categoryName" placeholder="Enter category name">
+        </div>
+        <button id="addCategoryButton">Add Category</button>
+        <hr>
+        <h2>Add Message</h2>
+        <div class="form-group">
+            <label for="categorySelect">Category:</label>
+            <select id="categorySelect">
+                <option value="">Select a category</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="messageInput">Messages:</label>
+            <textarea id="messageInput" placeholder="Enter messages here, start each message with $$"></textarea>
+        </div>
+        <button id="addMessagesButton">Add Messages</button>
+        <button id="startDisplayButton">Start Display</button>
+        <button id="stopDisplayButton">Stop Display</button>
+    </div>
+    
+    <script src="renderer.js"></script>
+    <script src="manageMessages.js"></script>
+    
+</body>
+</html>

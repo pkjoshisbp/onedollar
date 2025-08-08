@@ -1,0 +1,38 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif,Arial, sans-serif; /* Bootstrap uses a system font stack */
+    padding: 20px; /* Provides some padding around the content */
+}
+
+.form-group {
+    margin-bottom: 1rem; /* Space out elements */
+}
+
+label {
+    display: inline-block; /* Make labels inline */
+    margin-bottom: 0.5rem; /* Space below the label */
+    font-weight: bold; /* Bootstrap-style bold labels */
+}
+
+input, select, textarea, button {
+    display: block; /* Make inputs take the full container width */
+    width: 100%; /* Full width */
+    padding: 0.375rem 0.75rem; /* Padding inside the input */
+    font-size: 1rem; /* Font size similar to Bootstrap */
+    line-height: 1.5; /* Line height for better readability */
+    color: #495057; /* A gray color for text similar to Bootstrap's default */
+    background-color: #fff; /* White background */
+    border: 1px solid #ced4da; /* Light gray border */
+    border-radius: 0.25rem; /* Rounded corners */
+    margin-bottom: 1rem; /* Space below inputs */
+}
+
+textarea {
+    height: 250px;
+}
+button {
+    cursor: pointer;
+}
+
+input[type="color"] {
+    padding: 0; /* Remove padding for color picker */
+}
